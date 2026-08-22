@@ -27,7 +27,7 @@ Aplicación nativa para Android desarrollada en **Java** que permite consultar y
 
 ## 📱 Capturas de Pantalla
 
-![Pantallas de la App](Prueba.png)
+![Pantallas de la App](app/Prueba.png)
 ---
 
 ## 🔧 Configuración del Web Service Local
